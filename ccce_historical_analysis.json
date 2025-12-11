@@ -1,0 +1,98 @@
+{
+  "timestamp": "2025-12-11T14:02:01.961218",
+  "total_jobs_analyzed": 10,
+  "sample_size": 10,
+  "total_jobs_available": 154,
+  "results": [
+    {
+      "job_id": "d4csr9nnmdfs73af656g",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr9nnmdfs73af6550",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr97nmdfs73af654g",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr8vnmdfs73af6540",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr8si51bc738kbqd0",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr8fnmdfs73af6530",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr8a489vs73a4o6s0",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr7vnmdfs73af6520",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr7ki51bc738kbqc0",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    },
+    {
+      "job_id": "d4csr7fnmdfs73af651g",
+      "backend": "ibm_fez",
+      "ccce_status": "DISSONANCE",
+      "vector_sum": 73.99999999999999,
+      "scalar_potential": 90.25519375637059,
+      "num_attacks": 2,
+      "passed_validation": false
+    }
+  ]
+}

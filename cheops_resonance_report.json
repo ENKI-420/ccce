@@ -1,0 +1,24 @@
+{
+  "total_measurements": 2,
+  "successful_discharges": 0,
+  "success_rate": 0.0,
+  "harmonic_threshold": 19.94,
+  "measurements": [
+    {
+      "timestamp": "2025-12-11T13:58:20.366862",
+      "status": "DISSONANCE",
+      "vector_sum": 53.0,
+      "scalar_potential": 72.03471385380801,
+      "aura_mag": 70.0,
+      "aiden_mag": 17.0
+    },
+    {
+      "timestamp": "2025-12-11T13:58:20.366909",
+      "status": "DISSONANCE",
+      "vector_sum": 80.0,
+      "scalar_potential": 86.20904824900923,
+      "aura_mag": 86.0,
+      "aiden_mag": 6.0
+    }
+  ]
+}
